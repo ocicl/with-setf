@@ -1,0 +1,9 @@
+* with-setf
+
+Macros for setting a place for the duration of a scope.
+
+|---------+-----------------------------------------------|
+| source  | git:https://github.com/cbaggers/with-setf.git |
+| commit  | df3eed9                                       |
+| systems | with-setf                                     |
+|---------+-----------------------------------------------|
