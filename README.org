@@ -7,3 +7,4 @@ Macros for setting a place for the duration of a scope.
 | commit  | df3eed9                                       |
 | systems | with-setf                                     |
 |---------+-----------------------------------------------|
+ 
